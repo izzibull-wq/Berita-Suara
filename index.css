@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: #0a0a0a;
+  --surface-2: #161616;
+  --surface-3: #1e1e1e;
+  --line: #2b2b2b;
+  --text: #ffffff;
+  --muted: #c9c9c9;
+  --muted-2: #8f8f8f;
+  --accent: #e4002b;
+  --accent-dark: #a8001f;
+}
+
+html {
+  background: var(--surface);
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  overflow-anchor: auto;
+}
+
+body {
+  background: var(--surface);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+input, textarea {
+  font-family: inherit;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}

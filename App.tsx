@@ -24,175 +24,172 @@ type Berita = {
 const DAFTAR_BERITA: Berita[] = [
   {
     id: 1,
-    judul: "Andi Amran Sulaiman Terpilih Jadi Wapres Lewat Musyawarah Mufakat MPR",
+    judul: "Amran Sulaiman Resmi Dilantik Jadi Wapres, Gibran Hadir Disambut Tepuk Tangan",
     rubrik: "Nasional",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "MPR menetapkan Andi Amran Sulaiman sebagai Wakil Presiden untuk sisa masa jabatan 2024-2029, menggantikan Gibran Rakabuming Raka.",
+      "Andi Amran Sulaiman resmi dilantik sebagai Wakil Presiden RI untuk sisa masa jabatan 2024-2029. Gibran Rakabuming Raka hadir di pelantikan dan disambut tepuk tangan.",
     isi: [
-      "JAKARTA — Majelis Permusyawaratan Rakyat menetapkan Andi Amran Sulaiman sebagai Wakil Presiden RI untuk sisa masa jabatan 2024-2029. Keputusan diambil lewat musyawarah mufakat dalam Sidang Paripurna MPR di Kompleks Parlemen, Senayan, Jakarta, Jumat 11 Desember 2026.",
-      "Ketua MPR Ahmad Muzani mengumumkan hasil mufakat sekitar pukul 15.59 WIB.",
-      "Amran sebelumnya menjabat Menteri Pertanian dan memperoleh nomor urut 1, sedangkan Sugiono nomor urut 2.",
-      "Sugiono disebut memberikan kesempatan kepada Amran untuk mendampingi Presiden Prabowo Subianto, sehingga tidak dilakukan pemungutan suara.",
+      "JAKARTA — Andi Amran Sulaiman resmi dilantik sebagai Wakil Presiden Republik Indonesia untuk sisa masa jabatan 2024-2029 dalam Sidang Paripurna MPR di Gedung Nusantara, Kompleks Parlemen, Jakarta, Jumat 11 Desember 2026.",
+      "Pelantikan disaksikan Presiden Prabowo Subianto.",
+      "Gibran Rakabuming Raka juga hadir di pelantikan dan disambut tepuk tangan.",
+      "IHSG pada hari penetapan Amran sempat menguat dan ditutup di level 5.201.",
+      "Amran kini mendampingi Presiden Prabowo hingga akhir masa jabatan.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 2,
-    judul: "Filep Wamafma: Siapa Pun Wapresnya, Papua Butuh Keadilan",
+    judul: "Prabowo Geram Soal Laporan Palsu Selisih Ekspor 400 Persen",
     rubrik: "Nasional",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "Ketua Komite III DPD RI Filep Wamafma mendesak MPR dan pemerintah memprioritaskan penyelesaian konflik dan keadilan di Papua.",
+      "Presiden Prabowo Subianto geram soal laporan palsu ekspor dalam Sidang Kabinet Paripurna di Istana Negara.",
     isi: [
-      "JAKARTA — Ketua Komite III DPD RI Filep Wamafma menegaskan pengisian jabatan Wakil Presiden bukan persoalan utama bagi masyarakat Papua. Ia mendesak MPR dan pemerintah memprioritaskan penyelesaian persoalan kemanusiaan dan konflik berkepanjangan di Papua.",
-      "Pernyataan itu disampaikan dalam Sidang Paripurna MPR di Gedung Nusantara, Jakarta, Jumat 11 Desember 2026.",
-      "Siapa pun wapresnya, kami tidak peduli. Kami membutuhkan Papua segera diatasi persoalan yang sudah sangat lama, ujar Filep.",
-      "Ia kecewa karena forum MPR dinilai tidak menyampaikan belasungkawa bagi korban konflik. Ia menyebut angka korban yang disampaikan dalam forum, termasuk puluhan meninggal dan luka-luka serta warga mengungsi.",
-      "Ia juga menilai pendekatan militeristik telah gagal dan meminta pemerintah mengedepankan keadilan dan pemulihan kemanusiaan.",
+      "JAKARTA — Presiden Prabowo Subianto menegaskan penolakannya terhadap praktik manipulasi pasar dan laporan palsu dalam Sidang Kabinet Paripurna di Istana Negara, Jumat 11 Desember 2026.",
+      "Prabowo mengungkap adanya bukti perusahaan yang melaporkan pengiriman 100 ribu ton pulp, padahal negara penerima mencatat 600 ribu ton atau berselisih lebih dari 400 persen.",
+      "Prabowo meminta aparat jangan akal-akalan dan menindak manipulasi laporan ekspor.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 3,
-    judul: "15 Polisi Terluka Saat Amankan Aksi di Kantor Perwakilan PBB Jakarta",
+    judul: "Pemerintah Bergerak Tangani Kerusuhan Papua, 11.111 Warga Mengungsi",
     rubrik: "Nasional",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "Sebanyak 15 polisi terluka saat mengamankan aksi di Kantor Perwakilan PBB di Jakarta di tengah demonstrasi mahasiswa Papua.",
+      "Pemerintah bergerak menangani kerusuhan di Papua dan memprioritaskan perlindungan dan pemulihan korban.",
     isi: [
-      "JAKARTA — Sebanyak 15 polisi dilaporkan terluka saat mengamankan aksi di Kantor Perwakilan Perserikatan Bangsa-Bangsa di Jakarta, Jumat 11 Desember 2026.",
-      "Aksi tersebut berlangsung di tengah demonstrasi mahasiswa Papua yang menyampaikan aspirasi terkait situasi di Papua.",
-      "Aparat mengamankan jalannya aksi agar tetap tertib.",
-      "Hingga berita ini ditulis, belum ada keterangan resmi lebih lanjut soal penyebab luka dan kondisi para personel.",
+      "JAKARTA — Pemerintah bergerak menangani kerusuhan di Papua dengan memprioritaskan perlindungan dan pemulihan korban.",
+      "Berdasarkan data Polri hingga 4 Desember 2026, rangkaian kerusuhan di sejumlah wilayah Papua mengakibatkan 62 orang meninggal dunia, 69 orang luka-luka, dan 11.111 warga terpaksa mengungsi.",
+      "Presiden Prabowo pada 2 Desember 2026 menginstruksikan Menko Polkam untuk mempercepat penanganan.",
+      "Di sisi lain, Ketua Komite III DPD RI Filep Wamafma dalam Sidang Paripurna MPR mendesak pemerintah memprioritaskan keadilan dan penyelesaian konflik di Papua, bukan hanya pengisian jabatan Wapres.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 4,
-    judul: "Presiden Luncurkan Perlinsos Digital, Bansos Ditargetkan Tepat Sasaran",
+    judul: "Imigrasi Perketat Pengawasan WNA Jelang Libur Nataru",
     rubrik: "Nasional",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "Presiden Prabowo Subianto meluncurkan layanan Perlindungan Sosial Digital agar penyaluran bantuan sosial lebih tepat sasaran.",
+      "Ditjen Imigrasi memperketat pengawasan terhadap warga negara asing menjelang libur Natal 2026 dan Tahun Baru 2027.",
     isi: [
-      "JAKARTA — Presiden Prabowo Subianto meluncurkan layanan Perlindungan Sosial Digital di Gedung Aneka Bakti, Kementerian Sosial RI, Jakarta.",
-      "Layanan ini diharapkan membuat penyaluran bantuan sosial ke depan lebih tepat sasaran dan lebih mudah dipantau.",
-      "Pemerintah menargetkan data penerima lebih akurat sehingga bantuan tidak salah sasaran.",
+      "JAKARTA — Direktorat Jenderal Imigrasi memperketat pengawasan terhadap warga negara asing menjelang libur Natal 2026 dan Tahun Baru 2027.",
+      "Pengawasan diperketat di pintu masuk bandara, pelabuhan, dan tempat wisata.",
+      "Langkah ini untuk memastikan WNA yang masuk dan tinggal di Indonesia sesuai aturan.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 5,
-    judul: "Polisi Deteksi Indikasi Permainan Distribusi di Balik Naiknya Harga Pangan",
+    judul: "Pemerintah Rekrut 150 Talenta Digital untuk Perkuat GovTech",
     rubrik: "Nasional",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "Polisi mendeteksi indikasi permainan distribusi di balik naiknya harga pangan menjelang Natal dan Tahun Baru.",
+      "Pemerintah berencana merekrut sekitar 150 talenta digital untuk memperkuat pengembangan teknologi pemerintahan.",
     isi: [
-      "JAKARTA — Polisi mendeteksi adanya indikasi permainan distribusi yang memicu kenaikan harga pangan menjelang Natal dan Tahun Baru.",
-      "Dalam rangkuman yang sama, Kejati DKI disebut berhasil menyelamatkan uang negara Rp2,97 triliun dalam penanganan kasus korupsi.",
-      "Aparat mengimbau distributor dan pedagang tidak menimbun stok agar harga tetap stabil.",
+      "JAKARTA — Pemerintah berencana merekrut sekitar 150 talenta digital untuk memperkuat pengembangan teknologi pemerintahan atau Government Technology.",
+      "Rekrutmen ini diharapkan mempercepat layanan digital pemerintah yang lebih cepat, transparan, dan mudah diakses masyarakat.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 6,
-    judul: "Banjir dan Longsor Isolir 12 Desa di Aceh Tengah",
+    judul: "2 Seksi Tol Yogyakarta-Bawen Dibuka Gratis Saat Nataru 2026",
     rubrik: "Nasional",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "Banjir dan longsor mengisolir 12 desa di Aceh Tengah, akses jalan terputus dan distribusi bantuan dilakukan bertahap.",
+      "Dua seksi Tol Yogyakarta-Bawen dibuka gratis saat libur Natal dan Tahun Baru 2026, simak jadwal dan rutenya.",
     isi: [
-      "ACEH TENGAH — Banjir dan longsor mengisolir 12 desa di Aceh Tengah.",
-      "Akses jalan terputus di sejumlah titik sehingga distribusi bantuan harus dilakukan bertahap.",
-      "Penanganan difokuskan pada keselamatan warga, perbaikan akses, serta penguatan sungai dan sabo dam untuk mencegah banjir susulan.",
+      "YOGYAKARTA — Dua seksi Tol Yogyakarta-Bawen dibuka gratis saat libur Natal dan Tahun Baru 2026.",
+      "Pembukaan ini untuk mengurai kepadatan lalu lintas dan memperlancar arus mudik dan wisata.",
+      "Pengendara diimbau tetap mematuhi rambu dan batas kecepatan meski tol dibuka gratis.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 7,
-    judul: "Gadi Eisenkot Gantikan Netanyahu Sebagai Perdana Menteri Israel",
+    judul: "Ledakan Dua Tanker di Selat Hormuz, IRGC Buka Suara",
     rubrik: "Dunia",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "Gadi Eisenkot resmi menjadi Perdana Menteri Israel setelah memenangkan voting kepercayaan di Knesset, mengakhiri masa jabatan Benjamin Netanyahu.",
+      "Dua tanker disebut meledak di Selat Hormuz pada 11 Desember 2026, Korps Pasukan Revolusioner Islam Iran buka suara.",
     isi: [
-      "YERUSALEM — Gadi Eisenkot resmi menjadi Perdana Menteri Israel setelah memenangkan voting kepercayaan di Knesset.",
-      "Pergantian ini mengakhiri masa jabatan Benjamin Netanyahu.",
-      "Eisenkot sebelumnya mengumumkan pembentukan pemerintahan darurat dan meneken koalisi dengan sejumlah partai.",
-      "Pemerintah baru diharapkan segera menyusun kabinet dan menangani agenda keamanan serta politik dalam negeri.",
+      "SELAT HORMUZ — Korps Pasukan Revolusioner Islam mengatakan dua tanker meledak di Selat Hormuz pada 11 Desember 2026.",
+      "Peristiwa ini menambah ketegangan di jalur pelayaran energi paling sibuk di dunia.",
+      "Hingga kini penyebab ledakan masih dalam penyelidikan dan otoritas meminta kapal di sekitar meningkatkan kewaspadaan.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 8,
-    judul: "Serangan Drone Ukraina di Taganrog Rusia Tewaskan 14 Orang",
+    judul: "DPR AS Setujui Resolusi Akhiri Perang dengan Iran",
     rubrik: "Dunia",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "Serangan drone Ukraina di kota Taganrog, Rusia, menewaskan 14 orang dan menjadi sorotan terbaru dalam konflik.",
+      "Dewan Perwakilan AS menyetujui resolusi yang bertujuan mengakhiri perang dengan Iran.",
     isi: [
-      "TAGANROG — Serangan drone Ukraina di kota Taganrog, Rusia, menewaskan 14 orang menurut otoritas setempat.",
-      "Serangan ini menambah daftar eskalasi dalam konflik Rusia dan Ukraina.",
-      "Hingga kini belum ada keterangan lengkap soal kerusakan dan korban luka.",
-      "Situasi keamanan di wilayah perbatasan terus dipantau.",
+      "WASHINGTON — Dewan Perwakilan AS menyetujui resolusi yang bertujuan untuk mengakhiri perang dengan Iran pada 11 Desember 2026.",
+      "Resolusi ini menjadi sorotan karena menentukan arah kebijakan luar negeri AS di Timur Tengah.",
+      "Langkah selanjutnya menunggu proses di Senat dan sikap pemerintah.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 9,
-    judul: "Data 1,7 Juta Penumpang Bandara Changi Singapura Dicuri Peretas",
+    judul: "Putin: Perang Ukraina Baru Berakhir Jika Rusia Kuasai Seluruh Donbas",
     rubrik: "Dunia",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "Data pribadi sekitar 1,7 juta penumpang Bandara Changi Singapura dicuri peretas dalam serangan siber.",
+      "Presiden Rusia Vladimir Putin menyebut perang Ukraina baru berakhir jika Rusia menguasai seluruh Donbas.",
     isi: [
-      "SINGAPURA — Data pribadi sekitar 1,7 juta penumpang Bandara Changi Singapura dicuri peretas.",
-      "Bandara Changi disebut dihantam serangan siber yang menyebabkan kebocoran data.",
-      "Pihak pengelola bandara diminta memperkuat keamanan siber dan memberitahu penumpang yang terdampak.",
+      "MOSKOW — Presiden Rusia Vladimir Putin menyebut perang Ukraina baru berakhir jika Rusia menguasai seluruh Donbas.",
+      "Pernyataan ini disampaikan di tengah upaya diplomatik dan pertempuran yang masih berlangsung di sejumlah wilayah.",
+      "Ukraina dan sekutunya menolak syarat tersebut dan menyebutnya tidak dapat diterima.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 10,
-    judul: "AS dan China Perpanjang Gencatan Perang Dagang",
+    judul: "Lebih 100 Ribu Orang Demo di Prancis Soal Biaya Hidup",
     rubrik: "Dunia",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
-      "Amerika Serikat dan China memperpanjang gencatan perang dagang, China pun buka suara soal kesepakatan tersebut.",
+      "Lebih dari 100 ribu orang turun ke jalan di Prancis dalam protes terbaru soal biaya hidup.",
     isi: [
-      "WASHINGTON — Amerika Serikat memperpanjang gencatan perang dagang dengan China.",
-      "China buka suara soal gencatan perdagangan tersebut dan menyebut kedua negara masih perlu menjaga dialog.",
-      "Kesepakatan ini diharapkan meredakan ketegangan tarif dan memberi kepastian bagi pasar global.",
+      "PARIS — Lebih dari 100 ribu orang berunjuk rasa di seluruh Prancis pada Sabtu, menurut Kementerian Dalam Negeri, dalam protes terbaru soal biaya hidup.",
+      "Massa menuntut harga kebutuhan pokok lebih terjangkau dan upah yang lebih baik.",
+      "Aksi berlangsung damai di sejumlah kota besar.",
     ],
     sumber: "Berita Suara",
   },
   {
     id: 11,
+    judul: "Promo 12.12: Diskon Hingga 95 Persen dan Potongan Ongkir Rp100 Ribu",
+    rubrik: "Advertorial",
+    waktu: "12 Desember 2026",
+    ringkasan:
+      "Promo 12.12 dengan diskon hingga 95 persen dan potongan ongkir Rp100 ribu.",
+    isi: [
+      "Promo 12.12 hadir dengan diskon hingga 95 persen dan potongan ongkir Rp100 ribu.",
+      "Pelanggan bisa memaksimalkan promo dengan cek voucher, pilih toko terpercaya, dan manfaatkan gratis ongkir.",
+      "Ini adalah konten berbayar dari pemasang iklan, bukan liputan redaksi.",
+    ],
+    sumber: "Advertorial",
+  },
+  {
+    id: 12,
     judul: "Promo Akhir Tahun: Paket Promosi UMKM Cuma Rp 150 Ribu",
     rubrik: "Advertorial",
-    waktu: "Jumat, 11 Desember 2026",
+    waktu: "12 Desember 2026",
     ringkasan:
       "Promo khusus untuk pelaku usaha yang ingin produknya dikenal lebih luas.",
     isi: [
       "Paket ini berisi penayangan promosi di rubrik Advertorial selama 7 hari.",
       "Pemasang iklan bisa mengirim foto produk, deskripsi, dan nomor kontak.",
       "Tim Berita Suara akan membantu menyusun teks promosinya.",
-    ],
-    sumber: "Advertorial",
-  },
-  {
-    id: 12,
-    judul: "Produk Lokal Pilihan: Dukung Usaha Kecil, Kualitas Tetap Terjaga",
-    rubrik: "Advertorial",
-    waktu: "Jumat, 11 Desember 2026",
-    ringkasan:
-      "Produk usaha kecil dengan kualitas terjaga kini bisa dipesan langsung.",
-    isi: [
-      "Produk lokal ini dibuat oleh pelaku usaha kecil dengan bahan pilihan.",
-      "Pemesanan bisa dilakukan langsung lewat kontak yang tersedia di halaman ini.",
-      "Dukung produk lokal agar usaha kecil terus berkembang.",
+      "Ini adalah konten berbayar dari pemasang iklan, bukan liputan redaksi.",
     ],
     sumber: "Advertorial",
   },
@@ -450,7 +447,7 @@ export default function App() {
             </div>
             <div className="flex shrink-0 items-center gap-2">
               <span className="hidden rounded-sm bg-[var(--accent)] px-2 py-1 text-[11px] font-black tracking-wide sm:block">● LIVE Trending</span>
-              <span className="text-[12px] text-[var(--muted)]">Jumat, 11 Desember 2026</span>
+              <span className="text-[12px] text-[var(--muted)]">Sabtu, 12 Desember 2026</span>
             </div>
           </div>
           <label className="flex h-11 items-center gap-2 rounded-md border border-[#333] bg-[#151515] px-3">
@@ -562,7 +559,7 @@ export default function App() {
             <div><p className="text-[12px] font-bold">Cara Pakai</p><p className="mt-1 text-[12px] leading-relaxed text-[var(--muted)]">Pilih rubrik, cari berita, ketuk kartu untuk membaca lengkap, lalu tekan Dengarkan. Gunakan pemutar di bawah untuk memutar semua berita.</p></div>
             <div><p className="text-[12px] font-bold">Keamanan dan Privasi</p><p className="mt-1 text-[12px] leading-relaxed text-[var(--muted)]">Tidak ada login. Komentar tersimpan dan tampil untuk semua pengunjung.</p></div>
           </div>
-          <p className="mt-4 pb-2 text-[11px] text-[var(--muted-2)]">Berita Suara • Versi Manual • Jumat, 11 Desember 2026</p>
+          <p className="mt-4 pb-2 text-[11px] text-[var(--muted-2)]">Berita Suara • Versi Manual • Sabtu, 12 Desember 2026</p>
         </footer>
       </main>
 
